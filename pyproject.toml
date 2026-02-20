@@ -1,0 +1,17 @@
+[project]
+name = "clipboard-studio"
+version = "0.1.0"
+description = "A polished clipboard history manager"
+requires-python = ">=3.10"
+
+[project.scripts]
+clipboard-studio = "clipboard_studio.app:main"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+
+[tool.ruff.format]
+quote-style = "double"

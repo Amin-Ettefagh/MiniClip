@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local configs
+config.json
+
+# Local data
+_data/
+data/
+
+# Logs
+*.log
